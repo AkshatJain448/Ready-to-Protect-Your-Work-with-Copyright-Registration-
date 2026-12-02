@@ -1,0 +1,2 @@
+# Ready-to-Protect-Your-Work-with-Copyright-Registration-
+Filing Requirements Overview Taxzex Original books, photographs, software, music and art works. Intellectual property rights. In this presentation we will address the significance of copyright ownership records, the advantages of registration, and pitfalls in the application process. Phone: 8696625625, Email: help@taxzex, Website: www.taxzex.com
